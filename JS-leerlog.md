@@ -133,5 +133,10 @@ zag dr moeilijk uit begin het nu te begrijpen langzaam
 
 ![Screenshot 2024-05-30 221250](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/85b7a346-dba5-43f9-907f-ed761fa29240)
 
+YEHESSS!!!
+
+https://github.com/RubenErhardt/js-fundamentals/assets/144007147/db6e54df-2134-478f-9da0-d2d0555765b3
+
+
 
 

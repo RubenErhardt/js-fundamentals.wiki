@@ -106,6 +106,17 @@ WEER VERKEERDE SYMBOLS, NOTE TO SELF WEES VOORZICHTIG
 
 ![Screenshot 2024-05-30 215542](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/19df2d42-7d59-41d1-83f7-f3a5166d06d0)
 
+### multistring
+
+Ik moet nu zelf een string maken ? met deze tekst I am learning JavaScript  
+and I found it to be  
+quite fun! geen idee? zit een beetje vast...
+
+soms denk ik ook te moeilijk... 
+
+![Screenshot 2024-05-30 215542](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/f094011c-5425-4295-8181-dd231e998a67)
+
+
 
 
 

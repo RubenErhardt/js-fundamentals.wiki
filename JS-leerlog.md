@@ -137,6 +137,8 @@ YEHESSS!!!
 
 https://github.com/RubenErhardt/js-fundamentals/assets/144007147/db6e54df-2134-478f-9da0-d2d0555765b3
 
+stringchapter klaar, hier kan ik wel wat mee...
+
 
 
 

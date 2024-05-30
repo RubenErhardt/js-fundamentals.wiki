@@ -116,9 +116,22 @@ soms denk ik ook te moeilijk...
 
 ![Screenshot 2024-05-30 215542](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/f094011c-5425-4295-8181-dd231e998a67)
 
+### Nutrition table
+
+WOW SUPER VET DEZE HELEMAAL ZELF BEDACHT!!!! echt blij :))))
 
 
+![Screenshot 2024-05-30 220650](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/ceefe31d-65ed-48e7-a108-adb94fe240e2)
 
+### Capitalize word
+
+Deze toch wel weer lastig, ik dacht dat ik m had en ik snap het nu wel, ik deed het ook met plusje maar ergens toch de fout, nu ziet het er wel logisch uit. 
+
+### Name variations Project
+
+zag dr moeilijk uit begin het nu te begrijpen langzaam 
+
+![Screenshot 2024-05-30 221250](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/85b7a346-dba5-43f9-907f-ed761fa29240)
 
 
 

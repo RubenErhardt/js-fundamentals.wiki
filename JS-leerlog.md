@@ -61,4 +61,53 @@ eindelijk !! wel lastig
 
 ![Screenshot 2024-05-30 212723](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/0f1d0fee-e982-4d45-9317-73e7b32c000e)
 
+## Substrings
+### skip first letter 
+![Screenshot 2024-05-30 213347](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/0d2061fe-ac76-4873-a0a2-a626b16660c2)
+
+### 0-10 
+![Screenshot 2024-05-30 213821](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/156f85fc-d9de-4c17-887f-c98409eb8987)
+
+## Plus operator
+
+![Screenshot 2024-05-30 213935](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/f8e6eb0c-d4e4-47d9-a56f-385c2491689e)
+
+### combi plus operator en substring 
+
+![Screenshot 2024-05-30 214150](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/9c3f9585-8abe-4cc6-a7b3-64a8f3b69f7b)
+
+![Screenshot 2024-05-30 214302](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/ce6bad32-f07c-409b-92b9-da5681b988e7)
+
+## Template strings
+hmm ik snap niet wat ik precies fout doe
+met deze notities zou ik denken dat dit goed is
+Template strings, however, support interpolation and other nifty features
+
+The only difference is that template strings start and end with a backtick ` character
+
+Template strings support interpolation! This means you could write a variable in your string, and get its value. The syntax is straightforward, you wrap your variable name with a dollar sign and curly braces. Let's take an example where we have a variable language with a value of JavaScript
+
+Recap
+
+A template string is a string created with the backtick character: `
+Template strings can span multiple lines
+Template strings support interpolation with the ${variableName} syntax
+
+![Screenshot 2024-05-30 214714](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/0f149ef0-2962-4a41-85ee-07599519113e)
+
+verkeerde backticks gebruikt LOL
+
+![Screenshot 2024-05-30 215227](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/bc967aae-f12a-463c-81b3-621a38e2dd9f)
+
+### string advanced 
+WEER VERKEERDE SYMBOLS, NOTE TO SELF WEES VOORZICHTIG
+
+![Screenshot 2024-05-30 215437](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/5262a3b8-8007-404f-b156-bcd69eb3f52d)
+
+![Screenshot 2024-05-30 215542](https://github.com/RubenErhardt/js-fundamentals/assets/144007147/19df2d42-7d59-41d1-83f7-f3a5166d06d0)
+
+
+
+
+
 
